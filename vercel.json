@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    { "source": "/", "destination": "https://inclusive-grapefruit-888921.framer.app/" },
+    { "source": "/:path*", "destination": "https://inclusive-grapefruit-888921.framer.app/:path*" }
+  ]
+}
